@@ -8,19 +8,6 @@ travelTeaserHeading: Getting Here
 travelTeaserText: We've put together a travel guide with directions to Healey
   Barn, plus a few accommodation recommendations nearby.
 details:
-  - title: The Night Before
-    items:
-      - label: Date
-        value: Friday, 3rd September 2027
-      - label: Venue
-        value: Healey Hall, Northumberland
-      - label: Time
-        value: TBC - TBC
-    image: images/details/healey-hall.webp
-    note: We will be staying in the historic Healey Hall a short distance from the
-      venue. For those in the area the night before, we would love to welcome
-      you to a short drinks reception in the court yard. This is entirely
-      optional but we'd love to see you.
   - title: The Day
     image: images/details/healey-barn-from-the-smiths-30.5.19-rachel-dan-659.jpg.webp
     items:
@@ -28,33 +15,23 @@ details:
         value: Saturday, 4th September 2027
       - label: Venue
         value: Healey Barn, Northumberland
-      - label: Guest Arrival
-        value: 13:00 - 13:30
-      - label: Dress Code
-        value: TBC
-      - label: Evening Do
-        value: TBC
-      - label: Closing Time
-        value: 12am
-    note: A full Order of Service will be shared closer to the time
+    note: A full Order of Service and details around dress code will be shared
+      closer to the time.
   - title: The Morning After
     image: images/details/2h8gb8c-aerial-view-prudhoe-castle-989035528.webp
     items:
       - label: Date
         value: Sunday, 5th September 2027
       - label: Meeting Point
-        value: Prudhoe Castle
-      - label: Time
-        value: 11:00
-    note: For those still in the area on Sunday, we will be doing a short walk
-      starting from Prudhoe (pronounced prud-uh) Castle.
+        value: TBC
+    note: For those still in the area on Sunday, we will be doing a short walk that
+      you are all welcome to join. The route, time and meeting point will be
+      confirmed closer to the time.
 ---
-If you're here, it's because you are very important to us and we cannot wait to see you on our Wedding Day!
+Welcome to our wedding website.
 
+Here you will find all the information you need about the day including but not limited to: accommodation suggestions, event timings and a link to RSVP. 
 
+More information will be added as we get closer to the **BIG** day.
 
-Please have a look around. We have included lots of useful information about the weekend, accommodation suggestions and sightseeing options for anyone staying a little longer.
-
-
-
-Don't forget to RSVP by **TBC**.
+Please RSVP by **Sunday, 31st January 2027**.
