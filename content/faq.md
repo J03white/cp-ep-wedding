@@ -4,10 +4,9 @@ description: Answers to the questions we're asked most often
 type: faq
 faqs:
   - q: When should I RSVP by?
-    a: Please RSVP by TBC so we can finalise numbers with the venue and caterers.
-      The sooner the better!
+    a: Sunday, 31st January 2027
   - q: Is there a dress code?
-    a: Update with your dress code preference.
+    a: There will be... we just haven't decided yet
   - q: What time should I arrive for the ceremony?
     a: We'd recommend arriving between 1:00pm and 1:30pm for a 2:00pm ceremony.
   - q: Can I bring children?
