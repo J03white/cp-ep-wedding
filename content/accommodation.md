@@ -9,7 +9,7 @@ rooms:
     description: Traditional coaching inn in the centre of picturesque Corbridge,
       around 8 miles from Healey Barn. A great option for guests wanting to stay
       somewhere with plenty of pubs, cafés and shops nearby.
-    occupancy: Up to 2 guests (family rooms available)
+    occupancy: Up to 2 guests per room (family rooms available)
     features:
       - Pub & restaurant
       - Breakfast
@@ -21,7 +21,7 @@ rooms:
     description: Smart independent Victorian townhouse hotel overlooking Hexham
       Abbey, around 7 miles from Healey Barn. Probably the best all-round hotel
       option for guests wanting to stay in a town.
-    occupancy: Up to 2 guests
+    occupancy: Up to 2 guests per room
     features:
       - Restaurant & bar
       - Breakfast
@@ -35,7 +35,7 @@ rooms:
     description: Large country house hotel and resort set in extensive
       Northumberland countryside. A good choice for guests looking to make a
       weekend of the wedding.
-    occupancy: Up to 2 guests (family rooms available)
+    occupancy: "Up to 2 guests per room (family rooms available) "
     features:
       - Spa & pool
       - Two golf courses
@@ -65,7 +65,7 @@ rooms:
     description: Boutique country pub with rooms in Newton, around 5 miles from
       Healey Barn. A smaller and more characterful alternative to the larger
       hotels.
-    occupancy: Up to 2 guests
+    occupancy: Up to 2 guests per room
     features:
       - Pub & restaurant
       - Breakfast
@@ -78,7 +78,7 @@ rooms:
     icon: ⚓
     description: Traditional country inn at Whittonstall, approximately 5 miles from
       Healey Barn, offering a small number of individually furnished rooms.
-    occupancy: Up to 2 guests
+    occupancy: Up to 2 guests per room
     features:
       - Pub & restaurant
       - Breakfast
@@ -91,7 +91,7 @@ rooms:
     description: Contemporary two-bedroom self-catering cottage in Riding Mill, just
       2 miles / around 5 minutes by car from Healey Barn. Ideal for two couples
       or a small family.
-    occupancy: Up to 4 guests
+    occupancy: Up to 4 guests per room
     features:
       - Two king bedrooms
       - Two bathrooms
@@ -101,5 +101,8 @@ rooms:
       - 5-min walk to station
       - https://www.theboathouse-ridingmill.com/
     price_per_night: £££
-closing_note: Please contact hotels directly to check availability and book your room.
+closing_note: |-
+  Please contact hotels directly to check availability and book your room.
+
+  There are lots of other short term holiday rentals available in the area.
 ---
